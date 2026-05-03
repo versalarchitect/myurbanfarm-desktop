@@ -1,0 +1,8 @@
+{
+  "APP_URL": "https://myurbanfarm.ai",
+  "DASHBOARD_PATH": "/en/dashboard",
+  "SIGN_IN_PATH": "/en/sign-in",
+  "SUPABASE_AUTH_PATTERN": "supabase.co/auth",
+  "APP_SHELL_CLASS": "electron-app",
+  "AUTHENTICATED_ROUTES": ["/dashboard", "/admin", "/urban-farmer", "/farms", "/sales"]
+}
